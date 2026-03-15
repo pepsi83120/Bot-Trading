@@ -7,7 +7,8 @@ import schedule
 import time
 import threading
 from datetime import datetime
-
+BOT_TOKEN = os.environ.get("8723516152:AAHfY2yXQXZKsrGei34CmmzDiyn96Vg3Lek")
+ADMIN_ID  = int(os.environ.get("8406093364"))
 # ============================================================
 #  CONFIGURATION — modifie ces valeurs
 # ============================================================
